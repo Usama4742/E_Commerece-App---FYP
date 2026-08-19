@@ -1,4 +1,4 @@
-# mad_project
+# E-commerece-App
 
 A new Flutter project.
 
